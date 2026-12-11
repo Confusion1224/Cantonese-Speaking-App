@@ -328,7 +328,7 @@ const tongueTracker = {
 };
 
 /* Optional front camera (MediaPipe Face Landmarker) — drives the jaw. */
-const CAM_WASM = new URL("../node_modules/@mediapipe/tasks-vision/wasm", location.href).href;
+const CAM_WASM = new URL("../vendor/mediapipe/tasks-vision/wasm", location.href).href;
 const CAM_MODEL = new URL("./face_landmarker.task", location.href).href;
 const CAM_PANEL = { x: 584, y: 16, w: 200, h: 150 };
 const camVideoEl = $("camVideo");
@@ -2494,7 +2494,7 @@ function camRoundRect(x, y, w, h, r) {
 
 async function ensureCamModel() {
   if (camModel) return camModel;
-  const mp = await import("../node_modules/@mediapipe/tasks-vision/vision_bundle.mjs");
+  const mp = await import("../vendor/mediapipe/tasks-vision/vision_bundle.mjs");
   const vision = await mp.FilesetResolver.forVisionTasks(CAM_WASM);
   const common = {
     runningMode: "VIDEO", numFaces: 1, outputFaceBlendshapes: true,
