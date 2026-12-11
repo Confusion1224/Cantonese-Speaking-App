@@ -1,0 +1,735 @@
+[
+  {
+    "category": "元音",
+    "phonemes": [
+      {
+        "phoneme": "/a/",
+        "mouth_shape_image": "mouth_shape_image/元音/a.jpg",
+        "articulation_hint": "下巴放低，舌頭平放，位於口腔中央，嘴唇自然放鬆（不圓唇）。",
+        "words": [
+          {
+            "word": "花",
+            "jyutping": "faa1",
+            "highlighted_word": "花",
+            "highlighted_jyutping": "faa1",
+            "image": "img/元音/a/01_花.jpg"
+          },
+          {
+            "word": "瓜",
+            "jyutping": "gwaa1",
+            "highlighted_word": "瓜",
+            "highlighted_jyutping": "gwaa1",
+            "image": "img/元音/a/02_瓜.jpg"
+          },
+          {
+            "word": "馬",
+            "jyutping": "maa5",
+            "highlighted_word": "馬",
+            "highlighted_jyutping": "maa5",
+            "image": "img/元音/a/03_馬.jpg"
+          },
+          {
+            "word": "爸",
+            "jyutping": "baa1",
+            "highlighted_word": "爸",
+            "highlighted_jyutping": "baa1",
+            "image": "img/元音/a/04_爸.jpg"
+          },
+          {
+            "word": "媽",
+            "jyutping": "maa1",
+            "highlighted_word": "媽",
+            "highlighted_jyutping": "maa1",
+            "image": "img/元音/a/05_媽.jpg"
+          },
+          {
+            "word": "蝦",
+            "jyutping": "haa1",
+            "highlighted_word": "蝦",
+            "highlighted_jyutping": "haa1",
+            "image": "img/元音/a/06_蝦.jpg"
+          },
+          {
+            "word": "一家人",
+            "jyutping": "jat1 gaa1 jan4",
+            "highlighted_word": "家",
+            "highlighted_jyutping": "gaa1",
+            "image": "img/元音/a/07_一家人.jpg"
+          },
+          {
+            "word": "掛",
+            "jyutping": "gwaa3",
+            "highlighted_word": "掛",
+            "highlighted_jyutping": "gwaa3",
+            "image": "img/元音/a/08_掛.jpg"
+          },
+          {
+            "word": "叉",
+            "jyutping": "caa1",
+            "highlighted_word": "叉",
+            "highlighted_jyutping": "caa1",
+            "image": "img/元音/a/09_叉.jpg"
+          },
+          {
+            "word": "喇叭",
+            "jyutping": "laa3 baa1",
+            "highlighted_word": "喇叭",
+            "highlighted_jyutping": "laa3 baa1",
+            "image": "img/元音/a/10_喇叭.jpg"
+          },
+          {
+            "word": "爬",
+            "jyutping": "paa4",
+            "highlighted_word": "爬",
+            "highlighted_jyutping": "paa4",
+            "image": "img/元音/a/11_爬.jpg"
+          },
+          {
+            "word": "烏鴉",
+            "jyutping": "wu1 aa1",
+            "highlighted_word": "鴉",
+            "highlighted_jyutping": "aa1",
+            "image": "img/元音/a/12_烏鴉.jpg"
+          }
+        ]
+      }
+    ]
+  }
+,
+  {
+    "category": "元音",
+     "phonemes": [
+      {
+        "phoneme": "/ɐ/",
+        "articulation_hint": "嘴巴微微張開，舌頭放平但稍微向後縮，位於口腔中央偏後，肌肉放鬆，發音短促。",
+        "words": [
+          {
+            "word": "桔",
+            "jyutping": "gat1",
+            "highlighted_word": "桔",
+            "highlighted_jyutping": "gat1",
+            "image": "img/元音/ɐ/01_桔.jpg"
+          },
+          {
+            "word": "襪",
+            "jyutping": "mat6",
+            "highlighted_word": "襪",
+            "highlighted_jyutping": "mat6",
+            "image": "img/元音/ɐ/02_襪.jpg"
+          },
+          {
+            "word": "盒",
+            "jyutping": "hap6",
+            "highlighted_word": "盒",
+            "highlighted_jyutping": "hap6",
+            "image": "img/元音/ɐ/03_盒.jpg"
+          },
+          {
+            "word": "橙汁",
+            "jyutping": "caang4 zap1",
+            "highlighted_word": "汁",
+            "highlighted_jyutping": "zap1",
+            "image": "img/元音/ɐ/04_橙汁.jpg"
+          },
+          {
+            "word": "掘",
+            "jyutping": "gwat6",
+            "highlighted_word": "掘",
+            "highlighted_jyutping": "gwat6",
+            "image": "img/元音/ɐ/05_掘.jpg"
+          },
+          {
+            "word": "一",
+            "jyutping": "jat1",
+            "highlighted_word": "一",
+            "highlighted_jyutping": "jat1",
+            "image": "img/元音/ɐ/06_一.jpg"
+          },
+          {
+            "word": "十",
+            "jyutping": "sap6",
+            "highlighted_word": "十",
+            "highlighted_jyutping": "sap6",
+            "image": "img/元音/ɐ/07_十.jpg"
+          },
+          {
+            "word": "入",
+            "jyutping": "jap6",
+            "highlighted_word": "入",
+            "highlighted_jyutping": "jap6",
+            "image": "img/元音/ɐ/08_入.jpg"
+          },
+          {
+            "word": "筆",
+            "jyutping": "bat1",
+            "highlighted_word": "筆",
+            "highlighted_jyutping": "bat1",
+            "image": "img/元音/ɐ/09_筆.jpg"
+          },
+          {
+            "word": "咳",
+            "jyutping": "kat1",
+            "highlighted_word": "咳",
+            "highlighted_jyutping": "kat1",
+            "image": "img/元音/ɐ/10_咳.jpg"
+          },
+          {
+            "word": "骨",
+            "jyutping": "gwat1",
+            "highlighted_word": "骨",
+            "highlighted_jyutping": "gwat1",
+            "image": "img/元音/ɐ/11_骨.jpg"
+          },
+          {
+            "word": "日",
+            "jyutping": "jat6",
+            "highlighted_word": "日",
+            "highlighted_jyutping": "jat6",
+            "image": "img/元音/ɐ/12_日.jpg"
+          }
+        ]
+      }
+    ]
+  }
+,
+  {
+    "category": "元音",
+    "phonemes": [
+      {
+        "phoneme": "/ɛ/",
+        "mouth_shape_image": "mouth_shape_image/元音/ɛ.jpg",
+        "articulation_hint": "嘴巴微微張開，嘴角向兩側微微拉開，舌頭中部抬高，舌尖輕觸下排牙齒。",
+        "words": [
+          {
+            "word": "車",
+            "jyutping": "ce1",
+            "highlighted_word": "車",
+            "highlighted_jyutping": "ce1",
+            "image": "img/元音/ɛ/01_車.jpg"
+          },
+          {
+            "word": "遮",
+            "jyutping": "ze1",
+            "highlighted_word": "遮",
+            "highlighted_jyutping": "ze1",
+            "image": "img/元音/ɛ/02_遮.jpg"
+          },
+          {
+            "word": "啤",
+            "jyutping": "be1",
+            "highlighted_word": "啤",
+            "highlighted_jyutping": "be1",
+            "image": "img/元音/ɛ/03_啤.jpg"
+          },
+          {
+            "word": "蛇",
+            "jyutping": "se4",
+            "highlighted_word": "蛇",
+            "highlighted_jyutping": "se4",
+            "image": "img/元音/ɛ/04_蛇.jpg"
+          },
+          {
+            "word": "夜",
+            "jyutping": "je6",
+            "highlighted_word": "夜",
+            "highlighted_jyutping": "je6",
+            "image": "img/元音/ɛ/05_夜.jpg"
+          },
+          {
+            "word": "寫",
+            "jyutping": "se2",
+            "highlighted_word": "寫",
+            "highlighted_jyutping": "se2",
+            "image": "img/元音/ɛ/06_寫.jpg"
+          },
+          {
+            "word": "咩",
+            "jyutping": "me1",
+            "highlighted_word": "咩",
+            "highlighted_jyutping": "me1",
+            "image": "img/元音/ɛ/07_咩.jpg"
+          },
+          {
+            "word": "姐",
+            "jyutping": "ze2",
+            "highlighted_word": "姐",
+            "highlighted_jyutping": "ze2",
+            "image": "img/元音/ɛ/08_姐.jpg"
+          },
+          {
+            "word": "謝",
+            "jyutping": "ze6",
+            "highlighted_word": "謝",
+            "highlighted_jyutping": "ze6",
+            "image": "img/元音/ɛ/09_謝.jpg"
+          },
+          {
+            "word": "番茄",
+            "jyutping": "faan1 ke4",
+            "highlighted_word": "茄",
+            "highlighted_jyutping": "ke4",
+            "image": "img/元音/ɛ/10_番茄.jpg"
+          }
+        ]
+      }
+    ]
+  }
+,
+  {
+    "category": "元音",
+    "phonemes": [
+      {
+        "phoneme": "/i/",
+        "mouth_shape_image": "mouth_shape_image/元音/i.jpg",
+        "articulation_hint": "嘴巴張開程度小，嘴角大幅向兩側拉開像微笑，舌頭前部抬高接近上顎，舌尖輕觸下排牙齒。",
+        "words": [
+          {
+            "word": "B",
+            "jyutping": "bi1",
+            "highlighted_word": "B",
+            "highlighted_jyutping": "bi1",
+            "image": "img/元音/i/01_B.jpg"
+          },
+          {
+            "word": "耳",
+            "jyutping": "ji5",
+            "highlighted_word": "耳",
+            "highlighted_jyutping": "ji5",
+            "image": "img/元音/i/02_耳.jpg"
+          },
+          {
+            "word": "巴士",
+            "jyutping": "baa1 si2",
+            "highlighted_word": "士",
+            "highlighted_jyutping": "si2",
+            "image": "img/元音/i/03_巴士.jpg"
+          },
+          {
+            "word": "鎖匙",
+            "jyutping": "so2 si4",
+            "highlighted_word": "匙",
+            "highlighted_jyutping": "si4",
+            "image": "img/元音/i/04_鎖匙.jpg"
+          },
+          {
+            "word": "意粉",
+            "jyutping": "ji3 fan2",
+            "highlighted_word": "意",
+            "highlighted_jyutping": "ji3",
+            "image": "img/元音/i/05_意粉.jpg"
+          },
+          {
+            "word": "二",
+            "jyutping": "ji6",
+            "highlighted_word": "二",
+            "highlighted_jyutping": "ji6",
+            "image": "img/元音/i/06_二.jpg"
+          },
+          {
+            "word": "紙",
+            "jyutping": "zi2",
+            "highlighted_word": "紙",
+            "highlighted_jyutping": "zi2",
+            "image": "img/元音/i/07_紙.jpg"
+          },
+          {
+            "word": "獅子",
+            "jyutping": "si1 zi2",
+            "highlighted_word": "子",
+            "highlighted_jyutping": "zi2",
+            "image": "img/元音/i/08_獅子.jpg"
+          },
+          {
+            "word": "廁紙",
+            "jyutping": "ci3 zi2",
+            "highlighted_word": "紙",
+            "highlighted_jyutping": "zi2",
+            "image": "img/元音/i/09_廁紙.jpg"
+          },
+          {
+            "word": "芝士",
+            "jyutping": "zi1 si6",
+            "highlighted_word": "士",
+            "highlighted_jyutping": "si6",
+            "image": "img/元音/i/10_芝士.jpg"
+          },
+          {
+            "word": "醫生",
+            "jyutping": "ji1 sang1",
+            "highlighted_word": "醫",
+            "highlighted_jyutping": "ji1",
+            "image": "img/元音/i/11_醫生.jpg"
+          },
+          {
+            "word": "護士",
+            "jyutping": "wu6 si6",
+            "highlighted_word": "士",
+            "highlighted_jyutping": "si6",
+            "image": "img/元音/i/12_護士.jpg"
+          }
+        ]
+      }
+    ]
+  }
+,
+  {
+    "category": "元音",
+    "phonemes": [
+      {
+        "phoneme": "/œ/",
+        "articulation_hint": "嘴巴呈圓形（圓唇），嘴唇向前微微突出，舌頭後部抬高，類似發「歐」但嘴型更圓。",
+        "words": [
+          {
+            "word": "靴",
+            "jyutping": "hoe1",
+            "highlighted_word": "靴",
+            "highlighted_jyutping": "hoe1",
+            "image": "img/元音/œ/01_靴.jpg"
+          },
+          {
+            "word": "鋸",
+            "jyutping": "goe3",
+            "highlighted_word": "鋸",
+            "highlighted_jyutping": "goe3",
+            "image": "img/元音/œ/02_鋸.jpg"
+          },
+          {
+            "word": "着",
+            "jyutping": "zoek6",
+            "highlighted_word": "着",
+            "highlighted_jyutping": "zoek6",
+            "image": "img/元音/œ/03_着.jpg"
+          },
+          {
+            "word": "藥",
+            "jyutping": "joek6",
+            "highlighted_word": "藥",
+            "highlighted_jyutping": "joek6",
+            "image": "img/元音/œ/04_藥.jpg"
+          },
+          {
+            "word": "雀",
+            "jyutping": "zoek3",
+            "highlighted_word": "雀",
+            "highlighted_jyutping": "zoek3",
+            "image": "img/元音/œ/05_雀.jpg"
+          },
+          {
+            "word": "醬",
+            "jyutping": "zoeng3",
+            "highlighted_word": "醬",
+            "highlighted_jyutping": "zoeng3",
+            "image": "img/元音/œ/06_醬.jpg"
+          },
+          {
+            "word": "腳",
+            "jyutping": "goek3",
+            "highlighted_word": "腳",
+            "highlighted_jyutping": "goek3",
+            "image": "img/元音/œ/07_腳.jpg"
+          },
+          {
+            "word": "香",
+            "jyutping": "hoeng1",
+            "highlighted_word": "香",
+            "highlighted_jyutping": "hoeng1",
+            "image": "img/元音/œ/08_香.jpg"
+          },
+          {
+            "word": "羊",
+            "jyutping": "joeng4",
+            "highlighted_word": "羊",
+            "highlighted_jyutping": "joeng4",
+            "image": "img/元音/œ/09_羊.jpg"
+          },
+          {
+            "word": "象",
+            "jyutping": "zoeng6",
+            "highlighted_word": "象",
+            "highlighted_jyutping": "zoeng6",
+            "image": "img/元音/œ/10_象.jpg"
+          }
+        ]
+      }
+    ]
+  }
+,
+  {
+    "category": "元音",
+    "phonemes": [
+      {
+        "phoneme": "/ɔ/",
+          "articulation_hint": "嘴巴張開較大，嘴唇呈圓形（圓唇），舌頭後部向後縮並稍微抬高，下巴放低。",
+        "words": [
+          {
+            "word": "梳",
+            "jyutping": "so1",
+            "highlighted_word": "梳",
+            "highlighted_jyutping": "so1",
+            "image": "img/元音/ɔ/01_梳.jpg"
+          },
+          {
+            "word": "哥",
+            "jyutping": "go1",
+            "highlighted_word": "哥",
+            "highlighted_jyutping": "go1",
+            "image": "img/元音/ɔ/02_哥.jpg"
+          },
+          {
+            "word": "多",
+            "jyutping": "do1",
+            "highlighted_word": "多",
+            "highlighted_jyutping": "do1",
+            "image": "img/元音/ɔ/03_多.jpg"
+          },
+          {
+            "word": "波",
+            "jyutping": "bo1",
+            "highlighted_word": "波",
+            "highlighted_jyutping": "bo1",
+            "image": "img/元音/ɔ/04_波.jpg"
+          },
+          {
+            "word": "火",
+            "jyutping": "fo2",
+            "highlighted_word": "火",
+            "highlighted_jyutping": "fo2",
+            "image": "img/元音/ɔ/05_火.jpg"
+          },
+          {
+            "word": "蘋果",
+            "jyutping": "ping4 gwo2",
+            "highlighted_word": "果",
+            "highlighted_jyutping": "gwo2",
+            "image": "img/元音/ɔ/06_蘋果.jpg"
+          },
+          {
+            "word": "唱歌",
+            "jyutping": "coeng3 go1",
+            "highlighted_word": "歌",
+            "highlighted_jyutping": "go1",
+            "image": "img/元音/ɔ/07_唱歌.jpg"
+          },
+          {
+            "word": "拖鞋",
+            "jyutping": "to1 haai4",
+            "highlighted_word": "拖",
+            "highlighted_jyutping": "to1",
+            "image": "img/元音/ɔ/08_拖鞋.jpg"
+          },
+          {
+            "word": "菠蘿",
+            "jyutping": "bo1 lo4",
+            "highlighted_word": "菠",
+            "highlighted_jyutping": "bo1",
+            "image": "img/元音/ɔ/09_菠蘿.jpg"
+          },
+          {
+            "word": "坐",
+            "jyutping": "co5",
+            "highlighted_word": "坐",
+            "highlighted_jyutping": "co5",
+            "image": "img/元音/ɔ/10_坐.jpg"
+          },
+          {
+            "word": "左",
+            "jyutping": "zo2",
+            "highlighted_word": "左",
+            "highlighted_jyutping": "zo2",
+            "image": "img/元音/ɔ/11_左.jpg"
+          },
+          {
+            "word": "河馬",
+            "jyutping": "ho4 maa5",
+            "highlighted_word": "河",
+            "highlighted_jyutping": "ho4",
+            "image": "img/元音/ɔ/12_河馬.jpg"
+          }
+        ]
+      }
+    ]
+  }
+,
+  {
+    "category": "元音",
+    "phonemes": [
+      {
+        "phoneme": "/ɵ/",
+        "articulation_hint": "嘴巴微微張開，嘴唇呈圓形（圓唇）但肌肉放鬆，舌頭位置在口腔中央偏後，發音短促。",
+        "words": [
+          {
+            "word": "樽",
+            "jyutping": "zeon1",
+            "highlighted_word": "樽",
+            "highlighted_jyutping": "zeon1",
+            "image": "img/元音/ɵ/01_樽.jpg"
+          },
+          {
+            "word": "信",
+            "jyutping": "seon3",
+            "highlighted_word": "信",
+            "highlighted_jyutping": "seon3",
+            "image": "img/元音/ɵ/02_信.jpg"
+          },
+          {
+            "word": "唇",
+            "jyutping": "seon4",
+            "highlighted_word": "唇",
+            "highlighted_jyutping": "seon4",
+            "image": "img/元音/ɵ/03_唇.jpg"
+          },
+          {
+            "word": "出面",
+            "jyutping": "ceot1 min6",
+            "highlighted_word": "出",
+            "highlighted_jyutping": "ceot1",
+            "image": "img/元音/ɵ/04_出面.jpg"
+          },
+          {
+            "word": "甘筍",
+            "jyutping": "gam1 seon2",
+            "highlighted_word": "筍",
+            "highlighted_jyutping": "seon2",
+            "image": "img/元音/ɵ/05_甘筍.jpg"
+          },
+          {
+            "word": "恤衫",
+            "jyutping": "seot1 saam1",
+            "highlighted_word": "恤",
+            "highlighted_jyutping": "seot1",
+            "image": "img/元音/ɵ/06_恤衫.jpg"
+          }
+        ]
+      }
+    ]
+  }
+,
+  {
+    "category": "元音",
+    "phonemes": [
+      {
+        "phoneme": "/u/",
+        "articulation_hint": "嘴巴張開程度小，嘴唇用力向前突出並呈緊圓形（圓唇），舌頭後部抬高接近上顎。",
+        "words": [
+          {
+            "word": "鼓",
+            "jyutping": "gu2",
+            "highlighted_word": "鼓",
+            "highlighted_jyutping": "gu2",
+            "image": "img/元音/u/01_鼓.jpg"
+          },
+          {
+            "word": "菇",
+            "jyutping": "gu1",
+            "highlighted_word": "菇",
+            "highlighted_jyutping": "gu1",
+            "image": "img/元音/u/02_菇.jpg"
+          },
+          {
+            "word": "壺",
+            "jyutping": "wu4",
+            "highlighted_word": "壺",
+            "highlighted_jyutping": "wu4",
+            "image": "img/元音/u/03_壺.jpg"
+          },
+          {
+            "word": "污糟",
+            "jyutping": "wu1 zou1",
+            "highlighted_word": "污",
+            "highlighted_jyutping": "wu1",
+            "image": "img/元音/u/04_污糟.jpg"
+          },
+          {
+            "word": "虎",
+            "jyutping": "fu2",
+            "highlighted_word": "虎",
+            "highlighted_jyutping": "fu2",
+            "image": "img/元音/u/05_虎.jpg"
+          },
+          {
+            "word": "褲",
+            "jyutping": "fu3",
+            "highlighted_word": "褲",
+            "highlighted_jyutping": "fu3",
+            "image": "img/元音/u/06_褲.jpg"
+          }
+        ]
+      }
+    ]
+  }
+,
+  {
+    "category": "元音",
+    "phonemes": [
+      {
+        "phoneme": "/y/",
+        "articulation_hint": "嘴巴張開程度小，嘴唇向前突出並呈圓形（圓唇），舌頭前部抬高，類似發「i」但加上圓唇動作。",
+        "words": [
+          {
+            "word": "煮",
+            "jyutping": "zyu2",
+            "highlighted_word": "煮",
+            "highlighted_jyutping": "zyu2",
+            "image": "img/元音/y/01_煮.jpg"
+          },
+          {
+            "word": "豬",
+            "jyutping": "zyu1",
+            "highlighted_word": "豬",
+            "highlighted_jyutping": "zyu1",
+            "image": "img/元音/y/02_豬.jpg"
+          },
+          {
+            "word": "書",
+            "jyutping": "syu1",
+            "highlighted_word": "書",
+            "highlighted_jyutping": "syu1",
+            "image": "img/元音/y/03_書.jpg"
+          },
+          {
+            "word": "鼠",
+            "jyutping": "syu2",
+            "highlighted_word": "鼠",
+            "highlighted_jyutping": "syu2",
+            "image": "img/元音/y/04_鼠.jpg"
+          },
+          {
+            "word": "樹",
+            "jyutping": "syu6",
+            "highlighted_word": "樹",
+            "highlighted_jyutping": "syu6",
+            "image": "img/元音/y/05_樹.jpg"
+          },
+          {
+            "word": "魚",
+            "jyutping": "jyu4",
+            "highlighted_word": "魚",
+            "highlighted_jyutping": "jyu4",
+            "image": "img/元音/y/06_魚.jpg"
+          },
+          {
+            "word": "雨",
+            "jyutping": "jyu5",
+            "highlighted_word": "雨",
+            "highlighted_jyutping": "jyu5",
+            "image": "img/元音/y/07_雨.jpg"
+          },
+          {
+            "word": "薯仔",
+            "jyutping": "syu4 zai2",
+            "highlighted_word": "薯",
+            "highlighted_jyutping": "syu4",
+            "image": "img/元音/y/08_薯仔.jpg"
+          },
+          {
+            "word": "廚師",
+            "jyutping": "cyu4 si1",
+            "highlighted_word": "廚",
+            "highlighted_jyutping": "cyu4",
+            "image": "img/元音/y/09_廚師.jpg"
+          }
+        ]
+      }
+    ]
+  }
+]

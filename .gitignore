@@ -1,0 +1,7 @@
+node_modules/
+uploads/
+.DS_Store
+*.wav
+.env
+.env.*
+!.env.example

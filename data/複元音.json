@@ -1,0 +1,757 @@
+[
+  {
+    "category": "複元音",
+    "phonemes": [
+      {
+        "phoneme": "ai",
+        "words": [
+          {
+            "word": "奶",
+            "jyutping": "naai5",
+            "highlighted_word": "奶",
+            "highlighted_jyutping": "naai5",
+            "image": "img/複元音/ai/01_奶.jpg"
+          },
+          {
+            "word": "鞋",
+            "jyutping": "haai4",
+            "highlighted_word": "鞋",
+            "highlighted_jyutping": "haai4",
+            "image": "img/複元音/ai/02_鞋.jpg"
+          },
+          {
+            "word": "蟹",
+            "jyutping": "haai5",
+            "highlighted_word": "蟹",
+            "highlighted_jyutping": "haai5",
+            "image": "img/複元音/ai/03_蟹.jpg"
+          },
+          {
+            "word": "大",
+            "jyutping": "daai6",
+            "highlighted_word": "大",
+            "highlighted_jyutping": "daai6",
+            "image": "img/複元音/ai/04_大.jpg"
+          },
+          {
+            "word": "筷子",
+            "jyutping": "faai3 zi2",
+            "highlighted_word": "筷",
+            "highlighted_jyutping": "faai3",
+            "image": "img/複元音/ai/05_筷子.jpg"
+          },
+          {
+            "word": "曬",
+            "jyutping": "saai3",
+            "highlighted_word": "曬",
+            "highlighted_jyutping": "saai3",
+            "image": "img/複元音/ai/06_曬.jpg"
+          },
+          {
+            "word": "拜拜",
+            "jyutping": "baai1 baai3",
+            "highlighted_word": "拜",
+            "highlighted_jyutping": "baai1",
+            "image": "img/複元音/ai/07_拜拜.jpg"
+          },
+          {
+            "word": "怪獸",
+            "jyutping": "gwaai3 sau3",
+            "highlighted_word": "怪",
+            "highlighted_jyutping": "gwaai3",
+            "image": "img/複元音/ai/08_怪獸.jpg"
+          }
+        ]
+      },
+      {
+        "phoneme": "au",
+        "words": [
+          {
+            "word": "包",
+            "jyutping": "baau1",
+            "highlighted_word": "包",
+            "highlighted_jyutping": "baau1",
+            "image": "img/複元音/au/01_包.jpg"
+          },
+          {
+            "word": "貓",
+            "jyutping": "maau1",
+            "highlighted_word": "貓",
+            "highlighted_jyutping": "maau1",
+            "image": "img/複元音/au/02_貓.jpg"
+          },
+          {
+            "word": "跑",
+            "jyutping": "paau2",
+            "highlighted_word": "跑",
+            "highlighted_jyutping": "paau2",
+            "image": "img/複元音/au/03_跑.jpg"
+          },
+          {
+            "word": "炒",
+            "jyutping": "caau2",
+            "highlighted_word": "炒",
+            "highlighted_jyutping": "caau2",
+            "image": "img/複元音/au/04_炒.jpg"
+          },
+          {
+            "word": "咬",
+            "jyutping": "ngaau5",
+            "highlighted_word": "咬",
+            "highlighted_jyutping": "ngaau5",
+            "image": "img/複元音/au/05_咬.jpg"
+          },
+          {
+            "word": "飽",
+            "jyutping": "baau2",
+            "highlighted_word": "飽",
+            "highlighted_jyutping": "baau2",
+            "image": "img/複元音/au/06_飽.jpg"
+          },
+          {
+            "word": "拋",
+            "jyutping": "paau1",
+            "highlighted_word": "拋",
+            "highlighted_jyutping": "paau1",
+            "image": "img/複元音/au/07_拋.jpg"
+          },
+          {
+            "word": "鬧鐘",
+            "jyutping": "naau6 zung1",
+            "highlighted_word": "鬧",
+            "highlighted_jyutping": "naau6",
+            "image": "img/複元音/au/08_鬧鐘.jpg"
+          },
+          {
+            "word": "膠紙",
+            "jyutping": "gaau1 zi2",
+            "highlighted_word": "膠",
+            "highlighted_jyutping": "gaau1",
+            "image": "img/複元音/au/09_膠紙.jpg"
+          },
+          {
+            "word": "較剪",
+            "jyutping": "gaau3 zin2",
+            "highlighted_word": "較",
+            "highlighted_jyutping": "gaau3",
+            "image": "img/複元音/au/10_較剪.jpg"
+          },
+          {
+            "word": "學校",
+            "jyutping": "hok6 haau6",
+            "highlighted_word": "校",
+            "highlighted_jyutping": "haau6",
+            "image": "img/複元音/au/11_學校.jpg"
+          },
+          {
+            "word": "瞓覺",
+            "jyutping": "fan3 gaau3",
+            "highlighted_word": "覺",
+            "highlighted_jyutping": "gaau3",
+            "image": "img/複元音/au/12_瞓覺.jpg"
+          }
+        ]
+      },
+      {
+        "phoneme": "ɐi",
+        "words": [
+          {
+            "word": "雞",
+            "jyutping": "gai1",
+            "highlighted_word": "雞",
+            "highlighted_jyutping": "gai1",
+            "image": "img/複元音/ɐi/01_雞.jpg"
+          },
+          {
+            "word": "蟻",
+            "jyutping": "ngai5",
+            "highlighted_word": "蟻",
+            "highlighted_jyutping": "ngai5",
+            "image": "img/複元音/ɐi/02_蟻.jpg"
+          },
+          {
+            "word": "龜",
+            "jyutping": "gwai1",
+            "highlighted_word": "龜",
+            "highlighted_jyutping": "gwai1",
+            "image": "img/複元音/ɐi/03_龜.jpg"
+          },
+          {
+            "word": "衣櫃",
+            "jyutping": "ji1 gwai6",
+            "highlighted_word": "櫃",
+            "highlighted_jyutping": "gwai6",
+            "image": "img/複元音/ɐi/04_衣櫃.jpg"
+          },
+          {
+            "word": "梯",
+            "jyutping": "tai1",
+            "highlighted_word": "梯",
+            "highlighted_jyutping": "tai1",
+            "image": "img/複元音/ɐi/05_梯.jpg"
+          },
+          {
+            "word": "禮物",
+            "jyutping": "lai5 mat6",
+            "highlighted_word": "禮",
+            "highlighted_jyutping": "lai5",
+            "image": "img/複元音/ɐi/06_禮物.jpg"
+          },
+          {
+            "word": "喂",
+            "jyutping": "wai3",
+            "highlighted_word": "喂",
+            "highlighted_jyutping": "wai3",
+            "image": "img/複元音/ɐi/07_喂.jpg"
+          },
+          {
+            "word": "弟",
+            "jyutping": "dai6",
+            "highlighted_word": "弟",
+            "highlighted_jyutping": "dai6",
+            "image": "img/複元音/ɐi/08_弟.jpg"
+          },
+          {
+            "word": "睇",
+            "jyutping": "tai2",
+            "highlighted_word": "睇",
+            "highlighted_jyutping": "tai2",
+            "image": "img/複元音/ɐi/09_睇.jpg"
+          },
+          {
+            "word": "提子",
+            "jyutping": "tai4 zi2",
+            "highlighted_word": "提",
+            "highlighted_jyutping": "tai4",
+            "image": "img/複元音/ɐi/10_提子.jpg"
+          }
+        ]
+      },
+      {
+        "phoneme": "ɐu",
+        "words": [
+          {
+            "word": "鈎",
+            "jyutping": "ngau1",
+            "highlighted_word": "鈎",
+            "highlighted_jyutping": "ngau1",
+            "image": "img/複元音/ɐu/01_鈎.jpg"
+          },
+          {
+            "word": "口",
+            "jyutping": "hau2",
+            "highlighted_word": "口",
+            "highlighted_jyutping": "hau2",
+            "image": "img/複元音/ɐu/02_口.jpg"
+          },
+          {
+            "word": "狗",
+            "jyutping": "gau2",
+            "highlighted_word": "狗",
+            "highlighted_jyutping": "gau2",
+            "image": "img/複元音/ɐu/03_狗.jpg"
+          },
+          {
+            "word": "手",
+            "jyutping": "sau2",
+            "highlighted_word": "手",
+            "highlighted_jyutping": "sau2",
+            "image": "img/複元音/ɐu/04_手.jpg"
+          },
+          {
+            "word": "豆",
+            "jyutping": "dau6",
+            "highlighted_word": "豆",
+            "highlighted_jyutping": "dau6",
+            "image": "img/複元音/ɐu/05_豆.jpg"
+          },
+          {
+            "word": "頭",
+            "jyutping": "tau4",
+            "highlighted_word": "頭",
+            "highlighted_jyutping": "tau4",
+            "image": "img/複元音/ɐu/06_頭.jpg"
+          },
+          {
+            "word": "嬲",
+            "jyutping": "nau1",
+            "highlighted_word": "嬲",
+            "highlighted_jyutping": "nau1",
+            "image": "img/複元音/ɐu/07_嬲.jpg"
+          },
+          {
+            "word": "牛",
+            "jyutping": "ngau4",
+            "highlighted_word": "牛",
+            "highlighted_jyutping": "ngau4",
+            "image": "img/複元音/ɐu/08_牛.jpg"
+          },
+          {
+            "word": "嘔",
+            "jyutping": "au2",
+            "highlighted_word": "嘔",
+            "highlighted_jyutping": "au2",
+            "image": "img/複元音/ɐu/09_嘔.jpg"
+          },
+          {
+            "word": "鈕",
+            "jyutping": "nau2",
+            "highlighted_word": "鈕",
+            "highlighted_jyutping": "nau2",
+            "image": "img/複元音/ɐu/10_鈕.jpg"
+          },
+          {
+            "word": "厚",
+            "jyutping": "hau5",
+            "highlighted_word": "厚",
+            "highlighted_jyutping": "hau5",
+            "image": "img/複元音/ɐu/11_厚.jpg"
+          },
+          {
+            "word": "小丑",
+            "jyutping": "siu2 cau2",
+            "highlighted_word": "丑",
+            "highlighted_jyutping": "cau2",
+            "image": "img/複元音/ɐu/12_小丑.jpg"
+          }
+        ]
+      },
+      {
+        "phoneme": "ei",
+        "words": [
+          {
+            "word": "梨",
+            "jyutping": "lei4",
+            "highlighted_word": "梨",
+            "highlighted_jyutping": "lei4",
+            "image": "img/複元音/ei/01_梨.jpg"
+          },
+          {
+            "word": "鼻",
+            "jyutping": "bei6",
+            "highlighted_word": "鼻",
+            "highlighted_jyutping": "bei6",
+            "image": "img/複元音/ei/02_鼻.jpg"
+          },
+          {
+            "word": "被",
+            "jyutping": "pei5",
+            "highlighted_word": "被",
+            "highlighted_jyutping": "pei5",
+            "image": "img/複元音/ei/03_被.jpg"
+          },
+          {
+            "word": "棋",
+            "jyutping": "kei4",
+            "highlighted_word": "棋",
+            "highlighted_jyutping": "kei4",
+            "image": "img/複元音/ei/04_棋.jpg"
+          },
+          {
+            "word": "脷",
+            "jyutping": "lei6",
+            "highlighted_word": "脷",
+            "highlighted_jyutping": "lei6",
+            "image": "img/複元音/ei/05_脷.jpg"
+          },
+          {
+            "word": "皮帶",
+            "jyutping": "pei4 daai2",
+            "highlighted_word": "皮",
+            "highlighted_jyutping": "pei4",
+            "image": "img/複元音/ei/06_皮帶.jpg"
+          },
+          {
+            "word": "狐狸",
+            "jyutping": "wu4 lei4",
+            "highlighted_word": "狸",
+            "highlighted_jyutping": "lei4",
+            "image": "img/複元音/ei/07_狐狸.jpg"
+          },
+          {
+            "word": "飛機",
+            "jyutping": "fei1 gei1",
+            "highlighted_word": "飛",
+            "highlighted_jyutping": "fei1",
+            "image": "img/複元音/ei/08_飛機.jpg"
+          },
+          {
+            "word": "四",
+            "jyutping": "sei3",
+            "highlighted_word": "四",
+            "highlighted_jyutping": "sei3",
+            "image": "img/複元音/ei/09_四.jpg"
+          },
+          {
+            "word": "旗",
+            "jyutping": "kei4",
+            "highlighted_word": "旗",
+            "highlighted_jyutping": "kei4",
+            "image": "img/複元音/ei/10_旗.jpg"
+          }
+        ]
+      },
+      {
+        "phoneme": "iu",
+        "words": [
+          {
+            "word": "錶",
+            "jyutping": "biu1",
+            "highlighted_word": "錶",
+            "highlighted_jyutping": "biu1",
+            "image": "img/複元音/iu/01_錶.jpg"
+          },
+          {
+            "word": "蕉",
+            "jyutping": "ziu1",
+            "highlighted_word": "蕉",
+            "highlighted_jyutping": "ziu1",
+            "image": "img/複元音/iu/02_蕉.jpg"
+          },
+          {
+            "word": "跳",
+            "jyutping": "tiu3",
+            "highlighted_word": "跳",
+            "highlighted_jyutping": "tiu3",
+            "image": "img/複元音/iu/03_跳.jpg"
+          },
+          {
+            "word": "橋",
+            "jyutping": "kiu4",
+            "highlighted_word": "橋",
+            "highlighted_jyutping": "kiu4",
+            "image": "img/複元音/iu/04_橋.jpg"
+          },
+          {
+            "word": "笑",
+            "jyutping": "siu3",
+            "highlighted_word": "笑",
+            "highlighted_jyutping": "siu3",
+            "image": "img/複元音/iu/05_笑.jpg"
+          },
+          {
+            "word": "鳥",
+            "jyutping": "niu5",
+            "highlighted_word": "鳥",
+            "highlighted_jyutping": "niu5",
+            "image": "img/複元音/iu/06_鳥.jpg"
+          },
+          {
+            "word": "小",
+            "jyutping": "siu2",
+            "highlighted_word": "小",
+            "highlighted_jyutping": "siu2",
+            "image": "img/複元音/iu/07_小.jpg"
+          },
+          {
+            "word": "郵票",
+            "jyutping": "jau4 piu3",
+            "highlighted_word": "票",
+            "highlighted_jyutping": "piu3",
+            "image": "img/複元音/iu/08_郵票.jpg"
+          },
+          {
+            "word": "搖搖板",
+            "jyutping": "jiu4 jiu4 baan2",
+            "highlighted_word": "搖",
+            "highlighted_jyutping": "jiu4",
+            "image": "img/複元音/iu/09_搖搖板.jpg"
+          },
+          {
+            "word": "跳舞",
+            "jyutping": "tiu3 mou5",
+            "highlighted_word": "跳",
+            "highlighted_jyutping": "tiu3",
+            "image": "img/複元音/iu/10_跳舞.jpg"
+          },
+          {
+            "word": "釣魚",
+            "jyutping": "diu3 jyu4",
+            "highlighted_word": "釣",
+            "highlighted_jyutping": "diu3",
+            "image": "img/複元音/iu/11_釣魚.jpg"
+          }
+        ]
+      },
+      {
+        "phoneme": "œy",
+        "words": [
+          {
+            "word": "嘴",
+            "jyutping": "zeoi2",
+            "highlighted_word": "嘴",
+            "highlighted_jyutping": "zeoi2",
+            "image": "img/複元音/œy/01_嘴.jpg"
+          },
+          {
+            "word": "女",
+            "jyutping": "neoi5",
+            "highlighted_word": "女",
+            "highlighted_jyutping": "neoi5",
+            "image": "img/複元音/œy/02_女.jpg"
+          },
+          {
+            "word": "吹泡泡",
+            "jyutping": "ceoi1 paau1 paau1",
+            "highlighted_word": "吹",
+            "highlighted_jyutping": "ceoi1",
+            "image": "img/複元音/œy/03_吹泡泡.jpg"
+          },
+          {
+            "word": "水",
+            "jyutping": "seoi2",
+            "highlighted_word": "水",
+            "highlighted_jyutping": "seoi2",
+            "image": "img/複元音/œy/04_水.jpg"
+          },
+          {
+            "word": "排隊",
+            "jyutping": "paai4 deoi6",
+            "highlighted_word": "隊",
+            "highlighted_jyutping": "deoi6",
+            "image": "img/複元音/œy/05_排隊.jpg"
+          },
+          {
+            "word": "眼淚",
+            "jyutping": "ngaan5 leoi6",
+            "highlighted_word": "淚",
+            "highlighted_jyutping": "leoi6",
+            "image": "img/複元音/œy/06_眼淚.jpg"
+          },
+          {
+            "word": "舉手",
+            "jyutping": "geoi2 sau2",
+            "highlighted_word": "舉",
+            "highlighted_jyutping": "geoi2",
+            "image": "img/複元音/œy/07_舉手.jpg"
+          },
+          {
+            "word": "錘",
+            "jyutping": "ceoi4",
+            "highlighted_word": "錘",
+            "highlighted_jyutping": "ceoi4",
+            "image": "img/複元音/œy/08_錘.jpg"
+          }
+        ]
+      },
+      {
+        "phoneme": "ou",
+        "words": [
+          {
+            "word": "帽",
+            "jyutping": "mou2",
+            "highlighted_word": "帽",
+            "highlighted_jyutping": "mou2",
+            "image": "img/複元音/ou/01_帽.jpg"
+          },
+          {
+            "word": "煲",
+            "jyutping": "bou1",
+            "highlighted_word": "煲",
+            "highlighted_jyutping": "bou1",
+            "image": "img/複元音/ou/02_煲.jpg"
+          },
+          {
+            "word": "刀",
+            "jyutping": "dou1",
+            "highlighted_word": "刀",
+            "highlighted_jyutping": "dou1",
+            "image": "img/複元音/ou/03_刀.jpg"
+          },
+          {
+            "word": "兔",
+            "jyutping": "tou3",
+            "highlighted_word": "兔",
+            "highlighted_jyutping": "tou3",
+            "image": "img/複元音/ou/04_兔.jpg"
+          },
+          {
+            "word": "羽毛",
+            "jyutping": "jyu5 mou4",
+            "highlighted_word": "毛",
+            "highlighted_jyutping": "mou4",
+            "image": "img/複元音/ou/05_羽毛.jpg"
+          },
+          {
+            "word": "嘈",
+            "jyutping": "cou4",
+            "highlighted_word": "嘈",
+            "highlighted_jyutping": "cou4",
+            "image": "img/複元音/ou/06_嘈.jpg"
+          },
+          {
+            "word": "高",
+            "jyutping": "gou1",
+            "highlighted_word": "高",
+            "highlighted_jyutping": "gou1",
+            "image": "img/複元音/ou/07_高.jpg"
+          },
+          {
+            "word": "行路",
+            "jyutping": "haang4 lou6",
+            "highlighted_word": "路",
+            "highlighted_jyutping": "lou6",
+            "image": "img/複元音/ou/08_行路.jpg"
+          },
+          {
+            "word": "毛巾",
+            "jyutping": "mou4 gan1",
+            "highlighted_word": "毛",
+            "highlighted_jyutping": "mou4",
+            "image": "img/複元音/ou/09_毛巾.jpg"
+          },
+          {
+            "word": "漢堡包",
+            "jyutping": "hon3 bou2 baau1",
+            "highlighted_word": "堡",
+            "highlighted_jyutping": "bou2",
+            "image": "img/複元音/ou/10_漢堡包.jpg"
+          },
+          {
+            "word": "鬚",
+            "jyutping": "sou1",
+            "highlighted_word": "鬚",
+            "highlighted_jyutping": "sou1",
+            "image": "img/複元音/ou/11_鬚.jpg"
+          },
+          {
+            "word": "掃把",
+            "jyutping": "sou3 baa2",
+            "highlighted_word": "掃",
+            "highlighted_jyutping": "sou3",
+            "image": "img/複元音/ou/12_掃把.jpg"
+          }
+        ]
+      },
+      {
+        "phoneme": "ɔi",
+        "words": [
+          {
+            "word": "海",
+            "jyutping": "hoi2",
+            "highlighted_word": "海",
+            "highlighted_jyutping": "hoi2",
+            "image": "img/複元音/ɔi/01_海.jpg"
+          },
+          {
+            "word": "菜",
+            "jyutping": "coi3",
+            "highlighted_word": "菜",
+            "highlighted_jyutping": "coi3",
+            "image": "img/複元音/ɔi/02_菜.jpg"
+          },
+          {
+            "word": "袋",
+            "jyutping": "doi6",
+            "highlighted_word": "袋",
+            "highlighted_jyutping": "doi6",
+            "image": "img/複元音/ɔi/03_袋.jpg"
+          },
+          {
+            "word": "枱",
+            "jyutping": "toi2",
+            "highlighted_word": "枱",
+            "highlighted_jyutping": "toi2",
+            "image": "img/複元音/ɔi/04_枱.jpg"
+          },
+          {
+            "word": "彩虹",
+            "jyutping": "coi2 hung4",
+            "highlighted_word": "彩",
+            "highlighted_jyutping": "coi2",
+            "image": "img/複元音/ɔi/05_彩虹.jpg"
+          },
+          {
+            "word": "袋鼠",
+            "jyutping": "doi6 syu2",
+            "highlighted_word": "袋",
+            "highlighted_jyutping": "doi6",
+            "image": "img/複元音/ɔi/06_袋鼠.jpg"
+          },
+          {
+            "word": "海豚",
+            "jyutping": "hoi2 tyun4",
+            "highlighted_word": "海",
+            "highlighted_jyutping": "hoi2",
+            "image": "img/複元音/ɔi/07_海豚.jpg"
+          },
+          {
+            "word": "開心",
+            "jyutping": "hoi1 sam1",
+            "highlighted_word": "開",
+            "highlighted_jyutping": "hoi1",
+            "image": "img/複元音/ɔi/08_開心.jpg"
+          },
+          {
+            "word": "愛心",
+            "jyutping": "oi3 sam1",
+            "highlighted_word": "愛",
+            "highlighted_jyutping": "oi3",
+            "image": "img/複元音/ɔi/09_愛心.jpg"
+          },
+          {
+            "word": "海灘",
+            "jyutping": "hoi2 taan1",
+            "highlighted_word": "海",
+            "highlighted_jyutping": "hoi2",
+            "image": "img/複元音/ɔi/10_海灘.jpg"
+          }
+        ]
+      },
+      {
+        "phoneme": "ui",
+        "words": [
+          {
+            "word": "杯",
+            "jyutping": "bui1",
+            "highlighted_word": "杯",
+            "highlighted_jyutping": "bui1",
+            "image": "img/複元音/ui/01_杯.jpg"
+          },
+          {
+            "word": "攰",
+            "jyutping": "gui6",
+            "highlighted_word": "攰",
+            "highlighted_jyutping": "gui6",
+            "image": "img/複元音/ui/02_攰.jpg"
+          },
+          {
+            "word": "妹",
+            "jyutping": "mui6",
+            "highlighted_word": "妹",
+            "highlighted_jyutping": "mui6",
+            "image": "img/複元音/ui/03_妹.jpg"
+          },
+          {
+            "word": "灰",
+            "jyutping": "fui1",
+            "highlighted_word": "灰",
+            "highlighted_jyutping": "fui1",
+            "image": "img/複元音/ui/04_灰.jpg"
+          },
+          {
+            "word": "背囊",
+            "jyutping": "bui3 nong4",
+            "highlighted_word": "背",
+            "highlighted_jyutping": "bui3",
+            "image": "img/複元音/ui/05_背囊.jpg"
+          },
+          {
+            "word": "貝殼",
+            "jyutping": "bui3 hok3",
+            "highlighted_word": "貝",
+            "highlighted_jyutping": "bui3",
+            "image": "img/複元音/ui/06_貝殼.jpg"
+          },
+          {
+            "word": "玫瑰",
+            "jyutping": "mui4 gwai3",
+            "highlighted_word": "玫",
+            "highlighted_jyutping": "mui4",
+            "image": "img/複元音/ui/07_玫瑰.jpg"
+          }
+        ]
+      }
+    ]
+  }
+]

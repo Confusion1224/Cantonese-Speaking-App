@@ -1,0 +1,17 @@
+import ToJyutping from "to-jyutping";
+
+// Get just the jyutping text (space-separated)
+ToJyutping.getJyutpingText("你好");
+// Returns: "nei5 hou2"
+
+// Get array of [character, jyutping] pairs
+ToJyutping.getJyutpingList("你好");
+// Returns: [["你", "nei5"], ["好", "hou2"]]
+
+// Get formatted string with characters + jyutping in parentheses
+ToJyutping.getJyutping("你好");
+// Returns: "你(nei5)好(hou2)"
+
+// Get IPA pronunciation (International Phonetic Alphabet)
+ToJyutping.getIPAText("你好");
+// Returns: "nei̯˩˧.hou̯˧˥"

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>廣東話口語練習</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main Page View -->
+    <div id="mainView" class="view active">
+        <div class="container">
+            <main class="welcome">
+                <div class="welcome-copy">
+                    <div class="brand-mark" aria-hidden="true">粵</div>
+                    <p class="eyebrow">廣東話口語練習</p>
+                    <h1>廣東話<br><span>口語練習</span></h1>
+                    <p class="welcome-description">用圖片、口型提示和錄音，循序漸進地練習廣東話音素。</p>
+                    <button id="startBtn" class="btn btn-large">開始練習 <span aria-hidden="true">→</span></button>
+                    <p class="welcome-note">適合課堂及在家練習 · 支援手機及桌面瀏覽器</p>
+                </div>
+                <div class="welcome-art" aria-hidden="true">
+                    <div class="art-orbit orbit-one"></div>
+                    <div class="art-orbit orbit-two"></div>
+                    <div class="art-card">
+                        <span class="art-label">今日練習</span>
+                        <strong>聲母</strong>
+                        <span class="art-syllable">/ f /</span>
+                        <div class="art-progress"><span></span></div>
+                        <small>專注發音，慢慢進步</small>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Category View -->
+    <div id="categoryView" class="view">
+        <div class="container">
+                <div class="header">
+                <button id="backFromCategoryBtn" class="btn btn-back">← 返回</button>
+                <div class="header-title">
+                    <h1>請選擇一個發音類別</h1>
+                </div>
+                <div class="header-spacer"></div>
+            </div>
+            <div id="categoryList" class="phoneme-grid"></div>
+        </div>
+    </div>
+
+    <!-- Task List View -->
+    <div id="taskListView" class="view">
+        <div class="container">
+                <div class="header">
+                <button id="backFromTasksBtn" class="btn btn-back">← 返回</button>
+                <div class="header-title">
+                    <h1 id="categoryTitle">選擇音素</h1>
+                </div>
+                <div class="header-spacer"></div>
+            </div>
+            <div id="phonemeList" class="phoneme-grid"></div>
+        </div>
+    </div>
+
+    <!-- Practice View -->
+    <div id="practiceView" class="view">
+        <div class="container">
+            <div class="practice-content">
+                <div class="practice-left">
+                    <div class="practice-context">
+                        <button id="backFromPracticeBtn" class="btn btn-back">← 返回</button>
+                        <h2 id="practiceTitle">練習</h2>
+                    </div>
+
+                    <!-- Image Display -->
+                    <div class="image-container">
+                        <img id="practiceImage" src="" alt="練習圖片">
+                        <div class="counter">
+                            <span id="imageCounter">1</span> / <span id="imageTotal">0</span>
+                        </div>
+                    </div>
+
+                    <!-- Word Display Area -->
+                    <div class="word-display-area">
+                        <div id="wordOutput" class="word-output"></div>
+                    </div>
+
+                    <!-- Control Buttons -->
+                    <div class="controls">
+                        <button id="showWordBtn" class="btn btn-control">顯示詞語</button>
+                        <button id="recordBtn" class="btn btn-control btn-record">🎤 錄音（最長 5 秒）</button>
+                        <button id="simulateMouthBtn" class="btn btn-control btn-hint" type="button">模擬口型發音</button>
+                        <button id="articulationHintBtn" class="btn btn-control btn-hint">發音提示</button>
+                    </div>
+                    <div id="recordingStatus" class="recording-status" role="status" aria-live="polite" hidden></div>
+
+                    <!-- Playback Area -->
+                    <div id="playbackArea" class="playback-area" hidden>
+                        <audio id="recordedAudio" controls></audio>
+                        <button id="clearRecordingBtn" class="btn btn-small">清除錄音</button>
+                    </div>
+
+                    <!-- Navigation -->
+                    <div class="navigation">
+                        <button id="nextBtn" class="btn btn-next">下一個 →</button>
+                    </div>
+                </div>
+
+                <div class="practice-right" id="rightPanel">
+                    <section id="vowelFeedbackCard" class="vowel-feedback-card" hidden>
+                        <div class="vowel-feedback-header">
+                            <div class="vowel-feedback-title">
+                                <h3>即時元音回饋</h3>
+                                <span class="beta-badge">測試版</span>
+                            </div>
+                            <div class="tracker-camera-controls">
+                                <button id="trackerCameraOnBtn" class="btn btn-small" type="button">開啟鏡頭</button>
+                                <button id="trackerCameraOffBtn" class="btn btn-small" type="button" disabled>關閉鏡頭</button>
+                            </div>
+                        </div>
+                        <div id="trackerCameraStatus" class="tracker-camera-status" aria-live="polite">鏡頭未開啟</div>
+                        <iframe
+                            id="vowelTrackerFrame"
+                            title="即時元音回饋圖表"
+                            data-src="vocal-tract-formant-tracker-cantonese/vocal-tract-formant-tracker-cantonese.html?embed=1"
+                            allow="microphone; camera"
+                            loading="lazy"
+                        ></iframe>
+                        <p class="tracker-disclaimer">圖表只供練習參考，並非發音評分。</p>
+                    </section>
+                    <div id="hintCard" class="hint-card tracker-articulation-hint" hidden>
+                        <h4>發音提示</h4>
+                        <p id="articulationHintText" class="hint-text"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Completion View -->
+    <div id="completionView" class="view">
+        <div class="container completion-container">
+                <div class="completion-card">
+                <div class="completion-badge">任務完成</div>
+                <h1>你已完成所有圖片</h1>
+                <p>重新練習或返回主頁。</p>
+
+                <div class="completion-actions">
+                    <button id="playAgainBtn" class="btn btn-control">再玩一次</button>
+                    <button id="backToMainBtn" class="btn btn-control btn-secondary">返回主頁</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="recorder.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
