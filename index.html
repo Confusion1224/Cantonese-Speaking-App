@@ -92,12 +92,18 @@
                         <button id="simulateMouthBtn" class="btn btn-control btn-hint" type="button">模擬口型發音</button>
                         <button id="articulationHintBtn" class="btn btn-control btn-hint">發音提示</button>
                     </div>
-                    <div id="recordingStatus" class="recording-status" role="status" aria-live="polite" hidden></div>
+                    <div id="recordingFeedback" class="recording-feedback" hidden>
+                        <div id="recordingStatus" class="recording-status" role="status" aria-live="polite"></div>
+                        <div id="recordingTimer" class="recording-timer" hidden>
+                            <progress id="recordingProgress" max="5000" value="0" aria-label="錄音時間"></progress>
+                            <span id="recordingTimerText">0.0 / 5.0 秒</span>
+                        </div>
+                    </div>
 
                     <!-- Playback Area -->
                     <div id="playbackArea" class="playback-area" hidden>
                         <audio id="recordedAudio" controls></audio>
-                        <button id="clearRecordingBtn" class="btn btn-small">清除錄音</button>
+                        <button id="retakeRecordingBtn" class="btn btn-small">重新錄音</button>
                     </div>
 
                     <!-- Navigation -->
@@ -128,6 +134,13 @@
                         ></iframe>
                         <p class="tracker-disclaimer">圖表只供練習參考，並非發音評分。</p>
                     </section>
+                    <details id="trackerGuide" class="tracker-guide">
+                        <summary>如何閱讀圖表？</summary>
+                        <div class="tracker-guide-content">
+                            <p><strong>F1</strong> 大致反映元音開口度：數值較高通常代表開口較大。<strong>F2</strong> 大致反映舌位前後：數值較高通常偏前，較低通常偏後。</p>
+                            <p>紅點和紅色軌跡顯示即時量度；重播時會同步重現錄音時的軌跡。每個人的聲道和麥克風都不同，圖表只供練習觀察，並非發音評分或診斷；目前亦沒有校準的目標範圍。</p>
+                        </div>
+                    </details>
                     <div id="hintCard" class="hint-card tracker-articulation-hint" hidden>
                         <h4>發音提示</h4>
                         <p id="articulationHintText" class="hint-text"></p>

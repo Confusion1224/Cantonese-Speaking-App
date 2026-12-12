@@ -11,6 +11,8 @@ let mediaRecorder = null;
 let recordedChunks = [];
 let isRecording = false;
 let recordingStopController = null;
+let recordingTimerInterval = null;
+let recordingStartedAt = null;
 let trackerFrameRequested = false;
 let trackerFrameReady = false;
 let trackerPendingCommands = [];
@@ -40,10 +42,14 @@ const recordBtn = document.getElementById('recordBtn');
 const simulateMouthBtn = document.getElementById('simulateMouthBtn');
 const articulationHintBtn = document.getElementById('articulationHintBtn');
 const nextBtn = document.getElementById('nextBtn');
-const clearRecordingBtn = document.getElementById('clearRecordingBtn');
+const retakeRecordingBtn = document.getElementById('retakeRecordingBtn');
 const recordedAudio = document.getElementById('recordedAudio');
 const playbackArea = document.getElementById('playbackArea');
+const recordingFeedback = document.getElementById('recordingFeedback');
 const recordingStatus = document.getElementById('recordingStatus');
+const recordingTimer = document.getElementById('recordingTimer');
+const recordingProgress = document.getElementById('recordingProgress');
+const recordingTimerText = document.getElementById('recordingTimerText');
 const practiceContent = document.querySelector('.practice-content');
 const rightPanel = document.getElementById('rightPanel');
 const vowelFeedbackCard = document.getElementById('vowelFeedbackCard');
@@ -73,7 +79,7 @@ function setupEventListeners() {
     recordBtn.addEventListener('click', toggleRecording);
     if (articulationHintBtn) articulationHintBtn.addEventListener('click', toggleArticulationHint);
     nextBtn.addEventListener('click', nextImage);
-    clearRecordingBtn.addEventListener('click', clearRecording);
+    retakeRecordingBtn.addEventListener('click', retakeRecording);
     playAgainBtn.addEventListener('click', restartPractice);
     backToMainBtn.addEventListener('click', goToMainFromCompletion);
     vowelTrackerFrame.addEventListener('load', handleTrackerFrameLoad);
@@ -177,14 +183,16 @@ function handleTrackerMessage(event) {
     } else if (vowelFeedbackCard.hidden) {
         return;
     } else if (message.type === 'camera-state') {
+        trackerCameraStatus.classList.remove('is-replaying');
         trackerCameraStatus.textContent = message.message || '鏡頭狀態未明';
         trackerCameraOnBtn.disabled = message.active || message.busy;
         trackerCameraOffBtn.disabled = !message.active || message.busy;
     } else if (message.type === 'replay-state') {
+        trackerCameraStatus.classList.toggle('is-replaying', Boolean(message.active));
         trackerCameraStatus.textContent = message.active
             ? message.hasCameraFeedback
-                ? '正在重播錄音時的鏡頭量度（不儲存影像）'
-                : '正在重播錄音時的元音回饋（錄音時未使用鏡頭）'
+                ? '重播中：同步重現錄音時的鏡頭量度（不儲存影像）。'
+                : '重播中：這段錄音未有鏡頭量度，只重播元音軌跡。'
             : message.cameraActive ? '鏡頭已開啟' : '鏡頭未開啟';
     } else if (message.type === 'tracker-error') {
         trackerCameraStatus.textContent = `即時追蹤提示：${message.message}`;
@@ -205,6 +213,7 @@ function setTrackerVisibility(visible) {
             sendTrackerCommand('camera-close');
         }
         vowelFeedbackCard.hidden = true;
+        trackerCameraStatus.classList.remove('is-replaying');
         trackerCameraStatus.textContent = '鏡頭未開啟';
         trackerCameraOnBtn.disabled = false;
         trackerCameraOffBtn.disabled = true;
@@ -578,10 +587,48 @@ function goToMainFromCompletion() {
 }
 
 // Recording functionality
+function setRecordingFeedback(message, state = 'info') {
+    recordingFeedback.hidden = !message;
+    recordingFeedback.className = `recording-feedback${state ? ` is-${state}` : ''}`;
+    recordingStatus.textContent = message;
+}
+
+function updateRecordingTimer() {
+    if (recordingStartedAt === null) return;
+    const elapsedMs = Math.min(RECORDING_DURATION_MS, performance.now() - recordingStartedAt);
+    recordingProgress.value = elapsedMs;
+    recordingTimerText.textContent = `${(elapsedMs / 1000).toFixed(1)} / ${(RECORDING_DURATION_MS / 1000).toFixed(1)} 秒`;
+}
+
+function startRecordingTimer() {
+    stopRecordingTimer();
+    recordingStartedAt = performance.now();
+    recordingTimer.hidden = false;
+    updateRecordingTimer();
+    recordingTimerInterval = window.setInterval(updateRecordingTimer, 100);
+}
+
+function stopRecordingTimer() {
+    if (recordingTimerInterval !== null) {
+        window.clearInterval(recordingTimerInterval);
+        recordingTimerInterval = null;
+    }
+    if (recordingStartedAt !== null) updateRecordingTimer();
+    recordingStartedAt = null;
+}
+
+function resetRecordingTimer() {
+    stopRecordingTimer();
+    recordingTimer.hidden = true;
+    recordingProgress.value = 0;
+    recordingTimerText.textContent = `0.0 / ${(RECORDING_DURATION_MS / 1000).toFixed(1)} 秒`;
+}
+
 function toggleRecording() {
     if (isRecording) {
         recordBtn.disabled = true;
         recordBtn.textContent = '正在處理錄音…';
+        setRecordingFeedback('正在停止並整理錄音，請稍候…', 'processing');
         recordingStopController?.abort();
         return;
     }
@@ -599,11 +646,10 @@ async function startRecording() {
     recordBtn.disabled = false;
     nextBtn.disabled = true;
     backFromPracticeBtn.disabled = true;
-    clearRecordingBtn.disabled = true;
+    retakeRecordingBtn.disabled = true;
     recordBtn.classList.add('recording');
     recordBtn.textContent = STOP_RECORD_BUTTON_LABEL;
-    recordingStatus.hidden = true;
-    recordingStatus.textContent = '';
+    setRecordingFeedback('正在連接麥克風…', 'pending');
 
     const stopController = new AbortController();
     recordingStopController = stopController;
@@ -613,11 +659,15 @@ async function startRecording() {
             durationMs: RECORDING_DURATION_MS,
             signal: stopController.signal,
             onStart: () => {
+                startRecordingTimer();
+                setRecordingFeedback('正在錄音；按「停止錄音」可提早結束。', 'recording');
                 if (!isVowelPractice()) return;
                 sendTrackerCommand('start');
                 trackerCaptureStarted = true;
             },
             onStop: () => {
+                stopRecordingTimer();
+                setRecordingFeedback('正在整理錄音…', 'processing');
                 if (!trackerCaptureStarted) return;
                 sendTrackerCommand('stop');
                 trackerCaptureStarted = false;
@@ -630,12 +680,14 @@ async function startRecording() {
             recordedAudio.src = recordingUrl;
             playbackArea.hidden = false;
             practiceContent.classList.add('practice-content-recorded');
+            setRecordingFeedback('錄音完成。按播放重聽，或選「重新錄音」再試。', 'complete');
             requestAnimationFrame(resizeTrackerFrame);
         }
     } catch (err) {
         const errorName = err && err.name;
         if (errorName === 'AbortError' && stopController.signal.aborted) {
-            recordingStatus.hidden = true;
+            resetRecordingTimer();
+            setRecordingFeedback('錄音已取消。', 'info');
         } else {
             console.error('Recording error:', err);
             const errorMessage = errorName === 'NotAllowedError' || errorName === 'SecurityError'
@@ -647,33 +699,34 @@ async function startRecording() {
                             : err && err.message === 'Recording was too short'
                                 ? '錄音太短，請至少說出一個字後再停止。'
                                 : '錄音未能完成，請確認麥克風權限與裝置狀態後再試。';
-            recordingStatus.textContent = `錄音失敗：${errorMessage}`;
-            recordingStatus.hidden = false;
+            resetRecordingTimer();
+            setRecordingFeedback(`錄音失敗：${errorMessage}`, 'error');
         }
     } finally {
+        stopRecordingTimer();
         if (trackerCaptureStarted) sendTrackerCommand('stop');
         if (recordingStopController === stopController) recordingStopController = null;
         isRecording = false;
         recordBtn.disabled = false;
         nextBtn.disabled = false;
         backFromPracticeBtn.disabled = false;
-        clearRecordingBtn.disabled = false;
+        retakeRecordingBtn.disabled = false;
         recordBtn.classList.remove('recording');
         recordBtn.textContent = RECORD_BUTTON_LABEL;
     }
 }
 
 function resetRecording() {
+    resetRecordingTimer();
     recordBtn.textContent = RECORD_BUTTON_LABEL;
     recordBtn.classList.remove('recording');
     recordBtn.disabled = false;
     nextBtn.disabled = false;
     backFromPracticeBtn.disabled = false;
-    clearRecordingBtn.disabled = false;
+    retakeRecordingBtn.disabled = false;
     playbackArea.hidden = true;
     practiceContent.classList.remove('practice-content-recorded');
-    recordingStatus.hidden = true;
-    recordingStatus.textContent = '';
+    setRecordingFeedback('', '');
     recordedAudio.pause();
     recordedAudio.removeAttribute('src');
     recordedAudio.load();
@@ -685,8 +738,8 @@ function resetRecording() {
     if (isVowelPractice() && !vowelFeedbackCard.hidden) sendTrackerCommand('clear');
 }
 
-function clearRecording() {
-    resetRecording();
+function retakeRecording() {
+    void startRecording();
 }
 
 // Initialize
